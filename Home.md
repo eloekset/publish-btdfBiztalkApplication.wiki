@@ -8,3 +8,4 @@ This wiki will document new features introduced in this forked repository.
 # Contents
 - [Description](https://github.com/eloekset/publish-btdfBiztalkApplication/wiki/Description)
 - [Getting Started](https://github.com/eloekset/publish-btdfBiztalkApplication/wiki/Getting-Started)
+- [Octopus Deploy](https://github.com/eloekset/publish-btdfBiztalkApplication/wiki/Octopus-Deploy)
