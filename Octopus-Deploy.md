@@ -1,6 +1,6 @@
 1. Download this module and import into octopus deploy as shown in http://docs.octopusdeploy.com/display/OD/Script+Modules
 2. Create a deployment process that contains the steps shown in this screen shot:
-[TODO: Add Screenshot]
+![Screenshot_of_Octopus_process](https://github.com/eloekset/publish-btdfBiztalkApplication/blob/develop/docs/octopus_btdf_process.png)
 
 Each substep in the deployment step contains PowerShell snippets
 
