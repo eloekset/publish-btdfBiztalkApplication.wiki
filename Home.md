@@ -3,6 +3,7 @@ First of all, this wiki should point back to the original source wiki at TechNet
 
 The original wiki still points to repositories at CodePlex, which has been archived as part of the [shut down announced in 2017](https://blogs.msdn.microsoft.com/bharry/2017/03/31/shutting-down-codeplex/). The main repository at GitHub, which this repository forks, is owned by an anonymous user, which [doesn't respond to issues or pull requests](https://github.com/elangovana/publish-btdfBiztalkApplication/issues/9). Hence this repository continues the development in the develop branch, while the main branch stays in sync with the upstream main branch.
 
+This wiki will document new features introduced in this forked repository.
 
 # Description
 This script deploys a biztalk MSI built using BTDF, through standard BTDF steps as follows:
