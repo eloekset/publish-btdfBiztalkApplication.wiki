@@ -25,7 +25,7 @@ publish-btdfBiztalkApplication -msbuildPath "C:\Program Files (x86)\MSBuild\12.0
 ```
 
 #### EXAMPLE 5 - Octopus Deploy
-(Moved to a separate section of the wiki)
+To better document this process, this example has been [moved to a separate section of the wiki](https://github.com/eloekset/publish-btdfBiztalkApplication/wiki/Octopus-Deploy).
 
 #### EXAMPLE 6 - To see more details, get help!
 ```
