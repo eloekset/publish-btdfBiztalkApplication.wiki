@@ -25,7 +25,7 @@ $btdfProductName = $biztalkAppName
 ##Double quotes in PowerShell strings can be escaped using "" or `"
 ##In this example, see the value of /p:ENV_Settings is escaped with ""
 Write-Verbose "App pool identity: $appPoolIdentity"
-$deployOptions = @{"/p:VDIR_USERNAME"="$($appPoolIdentity)";
+$undeployOptions = @{"/p:VDIR_USERNAME"="$($appPoolIdentity)";
    "/p:VDIR_USERPASS"="$($appPoolPassword)";
    "/p:BTSACCOUNT"="biztalk";
 }
